@@ -8,11 +8,11 @@ import org.springframework.stereotype.Service;
  * @author norris.shelton
  */
 @Service
-public class ChatService {
+public class AiChatService {
 
     private final ChatClient chatClient;
 
-    public ChatService(ChatClient.Builder chatClientBuilder) {
+    public AiChatService(ChatClient.Builder chatClientBuilder) {
         chatClient = chatClientBuilder.build();
     }
 

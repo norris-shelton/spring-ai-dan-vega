@@ -11,9 +11,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class ChatController {
 
-    private final ChatService chatService;
+    private final AiChatService chatService;
 
-    public ChatController(ChatService chatService) {
+    public ChatController(AiChatService chatService) {
         this.chatService = chatService;
     }
 
