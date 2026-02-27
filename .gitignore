@@ -4,6 +4,7 @@ target/
 !**/src/test/**/target/
 .kotlin
 
+.private
 ### IntelliJ IDEA ###
 .idea/
 .idea/modules.xml
@@ -40,5 +41,4 @@ build/
 .DS_Store
 
 ### Secrets ###
-client.private.env.json
 application-local.properties

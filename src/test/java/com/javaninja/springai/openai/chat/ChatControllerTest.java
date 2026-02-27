@@ -1,4 +1,4 @@
-package com.javaninja.springai.openai;
+package com.javaninja.springai.openai.chat;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

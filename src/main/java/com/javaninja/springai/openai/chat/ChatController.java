@@ -1,6 +1,5 @@
-package com.javaninja.springai.openai;
+package com.javaninja.springai.openai.chat;
 
-import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -12,14 +11,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class ChatController {
 
-    private final ChatClient chatClient;
+    private final ChatService chatService;
 
-    public ChatController(ChatClient.Builder chatClientBuilder) {
-        chatClient = chatClientBuilder.build();
+    public ChatController(ChatService chatService) {
+        this.chatService = chatService;
     }
 
     @GetMapping("/dad-jokes")
     public String generate(@RequestParam(value = "message", defaultValue = "Tell me a joke") String message) {
-        return chatClient.prompt(message).call().content();
+        return chatService.generate(message);
     }
 }

@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Spring Boot application demonstrating Spring AI integration with OpenAI. Uses Spring AI's `ChatClient` for interacting with OpenAI's chat models.
 
+- **Java version:** 25
+- **Spring Boot:** 3.5.11
+- **Spring AI:** 1.1.2
+
 ## Build Commands
 
 ```bash
